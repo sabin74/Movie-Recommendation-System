@@ -10,7 +10,7 @@ Think of this as your friendly neighborhood movie buff who knows your taste insi
 
 ## 📸 Live Demo
 
-**[Click here to try the live app!](https://your-streamlit-app-link.streamlit.app)** 
+**[Click here to try the live app!](https://themovie.streamlit.app/)** 
 
 ---
 
@@ -77,7 +77,7 @@ After digging through 1 million ratings, here's what jumped out:
 ## 🚀 Quick Start Guide
 
 ### Option 1: Use the Live App (Easiest!)
-Just head to **[this link](https://your-streamlit-app-link.streamlit.app)** and start exploring!
+Just head to **[this link](https://themovie.streamlit.app/)** and start exploring!
 
 ### Option 2: Run It Yourself
 
@@ -206,9 +206,9 @@ I love:
 - 📚 Learning new things every day
 
 Connect with me:
-- [LinkedIn](https://linkedin.com/in/yourprofile)
-- [GitHub](https://github.com/yourusername)
-- [Twitter](https://twitter.com/yourhandle)
+- [LinkedIn](https://linkedin.com/in/sabin74)
+- [GitHub](https://github.com/sabin74)
+- [Website](https://www.lamsalsabin.com.np)
 
 ---
 
